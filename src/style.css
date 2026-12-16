@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@layer components {
+  form > fieldset {
+    @apply fieldset bg-base-200 border-base-300 rounded-box mb-2 w-xs border p-4;
+  }
+
+  form > fieldset > legend {
+    @apply fieldset-legend;
+  }
+
+  form > fieldset > label {
+    @apply label;
+  }
+
+  form > fieldset > input {
+    @apply input;
+  }
+
+  form > fieldset > textarea {
+    @apply textarea field-sizing-content w-full overflow-auto font-mono break-all whitespace-pre-wrap;
+  }
+
+  form > fieldset > button {
+    @apply btn btn-neutral mt-4;
+  }
+}
+
+@utility flex-center {
+  @apply flex justify-center;
+}
