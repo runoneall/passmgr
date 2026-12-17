@@ -1,5 +1,6 @@
 import { Hono } from "hono";
-import auth from "@/middleware/auth";
+import login from "@/login";
+import auth, { needauth } from "@/middleware/auth";
 import checkenv from "@/middleware/checkenv";
 import renderer from "@/middleware/renderer";
 import { Environment } from "@/types";
@@ -8,5 +9,13 @@ const app = new Hono<Environment>();
 app.use(checkenv);
 app.use(auth);
 app.use(renderer);
+
+app.get("/", needauth, (c) => c.redirect("/password-list"));
+
+app
+  .get("/login", (c) => {
+    return c.render(<login.Form />);
+  })
+  .post(login.Submit);
 
 export default app;
