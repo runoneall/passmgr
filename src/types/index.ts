@@ -3,6 +3,7 @@ import { Context as HonoContext } from "hono";
 
 export type Environment = {
   Bindings: {
+    password: string;
     db: KVNamespace;
   };
   Variables: {};
