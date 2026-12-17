@@ -27,6 +27,6 @@
   }
 }
 
-@utility flex-center {
-  @apply flex justify-center;
+@utility screen-center {
+  @apply flex h-dvh w-dvw items-center justify-center;
 }

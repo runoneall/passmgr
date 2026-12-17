@@ -10,7 +10,7 @@ export default {
       <>
         <title>login</title>
 
-        <div class="flex-center h-dvh w-dvw items-center">
+        <div class="screen-center">
           <form action="/login" method="post">
             <fieldset>
               <legend>input password</legend>

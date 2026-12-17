@@ -12,6 +12,7 @@
   "dependencies": {
     "daisyui": "^5.7.50",
     "hono": "^4.13.16",
+    "native-browser-otp": "^1.1.1",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
