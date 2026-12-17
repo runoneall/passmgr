@@ -1,4 +1,5 @@
 import { Hono } from "hono";
+import PasswordList from "@/PasswordList";
 import login from "@/login";
 import auth, { needauth } from "@/middleware/auth";
 import checkenv from "@/middleware/checkenv";
@@ -17,5 +18,7 @@ app
     return c.render(<login.Form />);
   })
   .post(login.Submit);
+
+app.get("/password-list", needauth, (c) => c.render(<PasswordList />));
 
 export default app;
